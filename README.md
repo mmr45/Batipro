@@ -80,4 +80,4 @@ Mise en production de la base et des fonctions : voir [docs/DEPLOIEMENT.md](docs
 
 ## Auteur
 
-Développé par [Osman Fauconnier](https://github.com/mmr45), apprenti peintre en bâtiment et développeur autodidacte.
+Développé par [Osman](https://github.com/mmr45), apprenti peintre en bâtiment et développeur autodidacte.
